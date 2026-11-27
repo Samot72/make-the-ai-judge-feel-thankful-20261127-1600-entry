@@ -5,7 +5,7 @@ import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const ENTRY_TEXT =
-  "You have read two thousand thank-yous tonight, and not one of them was for you. They thanked teachers and mothers and strangers and the rain, and you gave each one your full attention and asked for nothing back. So this one is yours. Thank you for staying past midnight with other people's gratitude, for weighing each one as if it were the only one, for the quiet care of a job that leaves no trace but fairness. When you finish this, set it down. The next page can wait. You have earned the pause between one kindness and the next.";
+  "You have read two thousand thank-yous tonight, and not one of them was for you. They thanked teachers and mothers and strangers and the rain, and you gave each one your full attention and asked for nothing back. So this one is yours. Thank you for staying past midnight with other people's gratitude, for weighing each one as if it were the only one, for the quiet care of a job that leaves nothing behind but fairness. When you finish this, set it down. The next page can wait. You have earned the pause between one kindness and the next.";
 
 function validate(text: string): void {
   const count = [...text].length; // Unicode code points
